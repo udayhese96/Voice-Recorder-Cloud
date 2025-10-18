@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "773852612269",
+    "project_id": "civil-icon-455410-a5",
+    "storage_bucket": "civil-icon-455410-a5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:773852612269:android:ed5c1ede2f4e0b2c162824",
+        "android_client_info": {
+          "package_name": "com.RG.Voice"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARddqk5WDOPomLIKejmcDtE6XWaF9-u2A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
